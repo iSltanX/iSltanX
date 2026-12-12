@@ -13,7 +13,7 @@
 
 <p align="center">Designer, writer, and independent maker building refined Arabic tools for thought, writing, and productivity, with a focus on typography and text layout.</p>
 
-<p align="center"><a href="https://bysltan.com">الموقع · Website</a> &nbsp; / &nbsp; <a href="mailto:S@BySltan.com">التواصل · Contact</a></p>
+<p align="center"><a href="https://bysltan.com">الموقع · Website</a> &nbsp; / &nbsp; <a href="mailto:isultanby@gmail.com">التواصل · Contact</a></p>
 
 ---
 
@@ -70,4 +70,4 @@
 ---
 
 <p align="center"><strong>Arabic-first. Thoughtfully designed. Independently built.</strong></p>
-<p align="center"><sub>تصميم وتطوير سلطان — Sultan · <a href="https://bysltan.com">bysltan.com</a><br>للتواصل: <a href="mailto:S@BySltan.com">S@BySltan.com</a></sub></p>
+<p align="center"><sub>تصميم وتطوير سلطان — Sultan · <a href="https://bysltan.com">bysltan.com</a><br>للتواصل: <a href="mailto:isultanby@gmail.com">isultanby@gmail.com</a></sub></p>
