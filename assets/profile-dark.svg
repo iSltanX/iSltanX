@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="224" viewBox="0 0 920 224" role="img" aria-labelledby="title desc">
+  <title id="title">Sultan — BySltan</title>
+  <desc id="desc">An editorial-style identity banner for an independent designer, writer and maker.</desc>
+  <rect width="920" height="224" rx="12" fill="#171A1D"/>
+  <path d="M36 37H884M36 187H884M36 37V187M654 37V187M884 37V187" stroke="#3F4744" fill="none"/>
+  <path d="M36 37h18m-18 0v18M884 187h-18m18 0v-18" stroke="#A4C2B0" stroke-width="2" fill="none"/>
+  <text x="56" y="62" font-family="Arial,Helvetica,sans-serif" font-size="11" letter-spacing="3" fill="#A4C2B0">INDEPENDENT PRACTICE</text>
+  <text x="54" y="124" font-family="Arial,Helvetica,sans-serif" font-size="63" font-weight="700" letter-spacing="8" fill="#F4F1EB">SULTAN</text>
+  <text x="57" y="155" font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="1" fill="#B7B9B3">DESIGNER / WRITER / MAKER</text>
+  <g fill="none" stroke="#3F4744">
+    <path d="M681 58H859M681 85H859M681 112H859M681 139H859M681 166H859"/>
+    <path d="M681 58V166M725.5 58V166M770 58V166M814.5 58V166M859 58V166"/>
+  </g>
+  <g stroke="#A4C2B0" stroke-width="2" fill="none">
+    <path d="M692 139H713V85H748V139H770V112H793V85H837V139H859"/>
+    <path d="M681 166H859" stroke-width="3"/>
+  </g>
+  <g fill="#A4C2B0"><circle cx="748" cy="85" r="3"/><circle cx="793" cy="85" r="3"/></g>
+  <text x="56" y="207" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2" fill="#B7B9B3">ARABIC-FIRST TOOLS</text>
+  <text x="864" y="207" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2" fill="#B7B9B3">BYSLTAN.COM</text>
+</svg>
