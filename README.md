@@ -17,6 +17,16 @@
 
 ---
 
+<h2 align="center"><a href="https://github.com/iSltanX/tastir">تسطير · Tastir</a></h2>
+
+<p align="center" dir="rtl"><strong>خطّط الصفحة، ثم قِس ما رسمه المتصفح.</strong><br>
+مكتبة مفتوحة المصدر للهندسة البصرية والطباعة الرقمية، مكتوبة بلغة Rust.</p>
+
+<p align="center" dir="ltr"><strong>Plan the page, then measure what the browser drew.</strong><br>
+An open-source library for visual geometry and digital typography, written in Rust.</p>
+
+---
+
 <div dir="rtl">
 
 ## منظومة الأدوات
